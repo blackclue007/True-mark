@@ -1,0 +1,29 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local XAMPP / development files
+*.log
+error_log
+logs/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Temporary diagnostic/test files
+smtp_test.php
+
+# Local database dumps
+*.sql
+
+# Temporary uploads/cache
+tmp/
+temp/
+cache/
+
+# Local configuration backups
+config.local.php
+config.production.php

@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../includes/layout.php';$u=require_faculty();top('Reports');?><div class="admin-page-header"><div><h2>My Reports</h2><p>Open your lectures to view and export attendance reports.</p></div><a class="btn btn-primary btn-sm" href="lectures.php">My lectures</a></div><?php bottom();?>
