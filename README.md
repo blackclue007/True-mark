@@ -9,7 +9,6 @@ An XAMPP PHP 8/MySQL attendance foundation with student registration, secure ses
 3. Confirm database credentials in [config/config.php](config/config.php) (XAMPP defaults are `root` and blank password).
 4. Open `http://localhost/truemark/`.
 
-Default administrator: `admin@truemark.local` / `Admin@123`. Change this password before any real use.
 
 Camera and GPS functionality require `localhost` or HTTPS, a camera-enabled browser, and user permission. Face detection assets are loaded from the face-api CDN; production deployment should self-host, version-pin, and integrity-check those files.
 
